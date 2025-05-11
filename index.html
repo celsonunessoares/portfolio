@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Celso Nunes - Assistente de Suporte em TI</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: {
+                            600: '#2563eb',
+                            700: '#1d4ed8',
+                            800: '#1e40af'
+                        },
+                        secondary: {
+                            100: '#f0f9ff',
+                            200: '#e0f2fe'
+                        }
+                    },
+                    animation: {
+                        'fade-in': 'fadeIn 0.5s ease-in-out',
+                        'slide-up': 'slideUp 0.5s ease-out',
+                        'pulse-slow': 'pulse 3s infinite'
+                    },
+                    keyframes: {
+                        fadeIn: {
+                            '0%': {
+                                opacity: '0'
+                            },
+                            '100%': {
+                                opacity: '1'
+                            }
+                        },
+                        slideUp: {
+                            '0%': {
+                                transform: 'translateY(20px)',
+                                opacity: '0'
+                            },
+                            '100%': {
+                                transform: 'translateY(0)',
+                                opacity: '1'
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+</head>
+
+<body class="bg-gray-100 p-4 md:p-8 print:p-0">
+    <div class="container mx-auto bg-white rounded-lg shadow-lg overflow-hidden max-w-4xl print:shadow-none">
+        <!-- Header -->
+        <div class="bg-gradient-to-r from-primary-600 to-primary-800 text-white p-8 print:p-6">
+            <div class="flex flex-col md:flex-row items-center animate-fade-in">
+                <!-- Foto de Perfil -->
+                <div
+                    class="w-32 h-32 rounded-full bg-white shadow-lg overflow-hidden mb-4 md:mb-0 md:mr-8 border-4 border-white hover:scale-105 transition-transform duration-300">
+                    <img src="img/celsonunes.jpg" alt="Foto de perfil" class="w-full h-full object-cover">
+                </div>
+
+                <!-- Informações Pessoais -->
+                <div class="flex-1">
+                    <h1 class="text-3xl font-bold mb-1">Celso Nunes Soares</h1>
+                    <h2 class="text-xl opacity-90 mb-4">Assistente de Suporte em TI</h2>
+
+                    <!-- Dados de Contato -->
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-2">
+                        <div class="flex items-center">
+                            <i class="fas fa-id-card mr-2 text-secondary-200"></i>
+                            <span>CNH: AB | Validade até Julho/2032</span>
+                        </div>
+
+                        <div class="flex items-center">
+                            <i class="fas fa-envelope mr-2 text-secondary-200"></i>
+                            <a href="mailto:celso.the@gmail.com" class="hover:underline">celso.the@gmail.com</a>
+                        </div>
+
+                        <div class="flex items-center">
+                            <i class="fas fa-phone mr-2 text-secondary-200"></i>
+                            <span>(86) 9.9801-7727</span>
+                        </div>
+
+                        <div class="flex items-center">
+                            <i class="fab fa-linkedin mr-2 text-secondary-200"></i>
+                            <a href="https://linkedin.com/in/celsonunessoares" target="_blank" rel="noopener noreferrer"
+                                class="hover:underline">
+                                linkedin.com/in/celsonunessoares
+                            </a>
+                        </div>
+
+                        <div class="flex items-center">
+                            <i class="fab fa-github mr-2 text-secondary-200"></i>
+                            <a href="https://github.com/celsonunessoares" target="_blank" rel="noopener noreferrer"
+                                class="hover:underline">
+                                github.com/celsonunessoares
+                            </a>
+                        </div>
+
+                        <div class="flex items-start">
+                            <i class="fas fa-map-marker-alt mr-2 text-secondary-200 mt-1"></i>
+                            <span>
+                                Condomínio Village Jóia - BR-226<br>
+                                Rua Ametista, Lote AN-07<br>
+                                Bairro Jóia – Timon-MA
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+  
+
+        <!-- Main Content -->
+        <div class="p-8 print:p-6">
+            <!-- About Section -->
+            <div class="mb-10 animate-slide-up">
+                <h2
+                    class="text-2xl font-bold text-primary-800 mb-6 border-b-2 border-primary-200 pb-2 flex items-center">
+                    <i class="fas fa-user mr-3"></i> Sobre Mim
+                </h2>
+                <div class="bg-secondary-100 p-6 rounded-lg shadow-sm hover-scale">
+                    <p class="text-gray-700 mb-4">
+                        Profissional com sólida trajetória de 17 anos como empreendedor na área de informática, unindo
+                        experiência prática em suporte técnico, redes e atendimento ao cliente com formação técnica e
+                        superior em andamento na área de desenvolvimento de sistemas. Atualmente cursando Técnico em
+                        Análise e Desenvolvimento de Sistemas pelo IFPI e Tecnologia em Sistemas para Internet pela
+                        PUC-Minas, com certificação em Programação Full Stack pelo SENAI-SP.
+
+                        <br>Possuo competências técnicas em linguagens como HTML5, CSS3, JavaScript, Python, Java e Node.js,
+                        além de frameworks como React Native e Django. Tenho conhecimento em bancos de dados (MySQL),
+                        versionamento com Git e princípios de segurança da informação. Atuo com foco em soluções,
+                        organização e trabalho em equipe, buscando sempre aplicar boas práticas de desenvolvimento e
+                        suporte.
+
+                    </p>
+                    <p class="text-gray-700">
+                        Estou em busca de uma oportunidade como Desenvolvedor Júnior ou Técnico de Suporte em TI, onde
+                        eu possa aplicar minha experiência e continuar evoluindo tecnicamente, contribuindo com
+                        responsabilidade, dedicação e espírito colaborativo.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Education Section -->
+            <div class="mb-10">
+                <h2
+                    class="text-2xl font-bold text-primary-800 mb-6 border-b-2 border-primary-200 pb-2 flex items-center animate-slide-up">
+                    <i class="fas fa-graduation-cap mr-3"></i> Formação Acadêmica
+                </h2>
+
+                <div class="space-y-8">
+                    <!-- IFPI -->
+                    <div class="timeline-item animate-slide-up">
+                        <div class="timeline-dot"></div>
+                        <div class="bg-secondary-100 p-6 rounded-lg shadow-sm hover-scale">
+                            <div class="flex flex-col md:flex-row md:justify-between md:items-center mb-2">
+                                <h3 class="text-xl font-semibold text-primary-700">IFPI - Instituto Federal do Piauí</h3>
+                                <span class="text-sm bg-blue-100 text-primary-800 px-3 py-1 rounded-full">
+                                    <i class="fas fa-spinner fa-spin mr-1"></i> Em andamento
+                                </span>
+                            </div>
+                            <h4 class="text-lg font-medium text-gray-700 mb-2">Técnico Análise Desenvolvimento de
+                                Sistemas</h4>
+                            <p class="text-gray-600 mb-3">
+                                <i class="far fa-calendar-alt mr-1"></i> Agosto de 2023 - Presente | Floriano – PI
+                            </p>
+                            <p class="text-gray-700">
+                                <i class="fas fa-book-open mr-1"></i> Curso técnico abrangente que oferece formação teórica e prática
+                                em desenvolvimento de software, análise de sistemas e programação. Inclui tópicos como  bancos de dados,           segurança da informação e metodologias ágeis.
+                            </p>
+                            <br><p class="text-gray-700">O curso de Análise e Desenvolvimento de Sistemas é uma formação técnica que
+                                capacita os alunos a projetar, desenvolver e manter sistemas de software. O curso abrange uma
+                                variedade de tópicos, incluindo programação, análise de requisitos, design de sistemas,
+                                bancos de dados, segurança da informação e metodologias ágeis.
+                                Os alunos aprendem a usar linguagens de programação populares, como Java, Python, C# e JavaScript,
+                                além de frameworks e ferramentas relevantes para o desenvolvimento de software. O curso também
+                                enfatiza a importância da documentação, testes e manutenção de sistemas.</p>
+                            <p class="text-gray-700">Além disso, o curso de Análise e Desenvolvimento de Sistemas pode incluir
+                                disciplinas relacionadas a habilidades interpessoais, como trabalho em equipe, comunicação e
+                                resolução de problemas, que são essenciais para o sucesso na área de tecnologia da informação.
+                                Os alunos também podem ter a oportunidade de participar de projetos práticos, estágios ou                          projetos acadêmicos para aplicar seus conhecimentos em situações reais.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- PUC-MG -->
+                    <div class="timeline-item animate-slide-up" style="animation-delay: 0.1s">
+                        <div class="timeline-dot"></div>
+                        <div class="bg-secondary-100 p-6 rounded-lg shadow-sm hover-scale">
+                            <div class="flex flex-col md:flex-row md:justify-between md:items-center mb-2">
+                                <h3 class="text-xl font-semibold text-primary-700">PUC-MG - Pontifícia Universidade
+                                    Católica de Minas Gerais</h3>
+                                <span class="text-sm bg-blue-100 text-primary-800 px-3 py-1 rounded-full">
+                                    <i class="fas fa-spinner fa-spin mr-1"></i> Em andamento
+                                </span>
+                            </div>
+                            <h4 class="text-lg font-medium text-gray-700 mb-2">Tecnologia em Sistemas para Internet</h4>
+                            <p class="text-gray-600 mb-3">
+                                <i class="far fa-calendar-alt mr-1"></i> Fevereiro de 2023 - Presente | EAD (5º Período)
+                            </p>
+                            <p class="text-gray-700 mb-3">
+                                <i class="fas fa-book-open mr-1"></i>
+                                Formação superior focada no desenvolvimento de sistemas, aplicativos e soluções web,
+                                abrangendo programação web, design de interfaces, bancos de dados e segurança da
+                                informação. Inclui desenvolvimento de Soft Skills e competências comportamentais.
+
+                            <br><p class="text-gray-700">O Curso Tecnólogo em Sistemas Web é uma opção de formação de
+                                nível superior que se
+                                concentra no desenvolvimento de sistemas, aplicativos e soluções web. Ele é
+                                projetado
+                                para preparar os alunos para atuaremna área de tecnologia da informação com um foco
+                                específico em aplicações web.
+                                O curso Tecnólogos em Sistemas Web abrangem uma variedade de tópicos, incluindo
+                                programação web, desenvolvimento de aplicativos, design de interfaces de usuário,
+                                bancos de dados, segurança da informação, entre outros. Os alunos aprendem linguagens de
+                                programação web como HTML, CSS, JavaScript, além de frameworks e tecnologias web
+                                modernas.Durante o curso, na disciplina Competências Comportamentais são trabalhadas as Soft
+                                Skills, ou seja, os atributos pessoais necessários ao profissional atual.</p>
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- SENAI-SP -->
+                    <div class="timeline-item animate-slide-up" style="animation-delay: 0.2s">
+                        <div class="timeline-dot"></div>
+                        <div class="bg-secondary-100 p-6 rounded-lg shadow-sm hover-scale">
+                            <div class="flex flex-col md:flex-row md:justify-between md:items-center mb-2">
+                                <h3 class="text-xl font-semibold text-primary-700">SENAI-SP</h3>
+                                <span class="text-sm bg-green-100 text-green-800 px-3 py-1 rounded-full">
+                                    <i class="fas fa-check-circle mr-1"></i> Concluído
+                                </span>
+                            </div>
+                            <h4 class="text-lg font-medium text-gray-700 mb-2">Programação Full Stack</h4>
+                            <p class="text-gray-600 mb-3">
+                                <i class="far fa-calendar-alt mr-1"></i> Setembro de 2023 - Novembro 2024 | EAD
+                            </p>
+                            <p class="text-gray-700">
+                            <i class="fas fa-book-open mr-1"></i>
+                                Formação completa que capacita desenvolvedores para trabalhar em todos os aspectos de
+                                aplicações web, desde frontend (HTML, CSS, JavaScript) até backend (Node.js, bancos de
+                                dados). Inclui tecnologias modernas e boas práticas de desenvolvimento.
+                            </p>
+                            <br><p class="text-gray-700">
+                                O curso de Programação Full Stack é uma formação completa quecapacita os desenvolvedores
+                                capazes de trabalhar em todos os aspectos de uma aplicação web, desde o desenvolvimento
+                                do frontend até o backend.
+                                Ocurso deProgramaçãoFullStackensina uma variedade de linguagens de programação,
+                                frameworks e tecnologias relevantes para cada camada da aplicação. Isso pode incluir
+                                linguagens como HTML, CSS, JavaScript para o frontend, e linguagens como Python, Ruby,
+                                Java, C# ou JavaScript (Node.js) para o backend. Além disso, os alunos podem aprender a
+                                usar bancos de dados, servidores web, sistemas de controle de versão e muito mais.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        
+
+            <div class="mb-10">
+                <h2
+                    class="text-2xl font-bold text-primary-800 mb-6 border-b-2 border-primary-200 pb-2 flex items-center animate-slide-up">
+                    <i class="fas fa-code mr-2"></i> Tecnologias
+                </h2>
+                <div class="bg-secondary-100 p-6 rounded-lg shadow-sm hover-scale">
+                    <!-- <div class="flex flex-col md:flex-row md:justify-between md:items-center mb-4">
+                        <h3 class="text-xl font-semibold text-primary-700">Portal Arena – Gráfica e Cópias</h3>
+                        <span class="text-sm bg-gray-200 text-gray-800 px-3 py-1 rounded-full">
+                            <i class="far fa-clock mr-1"></i> 17 anos
+                        </span>
+                    </div> -->
+                    <!-- <h4 class="text-lg font-medium text-gray-700 mb-2">Empreendedor (Micro Empreendedor Individual -
+                        MEI)</h4>
+                    <p class="text-gray-600 mb-4">
+                        <i class="far fa-calendar-alt mr-1"></i> Maio de 2003 - Março de 2020 | Teresina-PI
+                    </p>
+                    <div class="mb-4">
+                        <h5 class="font-medium text-gray-800 mb-2 flex items-center">
+                            <i class="fas fa-tasks mr-2"></i> Principais Responsabilidades:
+                        </h5>
+                        <ul class="list-disc pl-5 space-y-1 text-gray-700">
+                            <li>Atendimento ao público no caixa e recebimento de pagamentos</li>
+                            <li>Gestão do negócio e operações diárias</li>
+                            <li>Manutenção de equipamentos de informática</li>
+                            <li>Suporte técnico a clientes</li>
+                            <li>Controle de estoque e finanças</li>
+                        </ul>
+                    </div> -->
+                    <div class="flex flex-wrap gap-2">
+                        <span
+                            class="skill-tag bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm flex items-center gap-1">
+                            <i class="fab fa-html5"></i> HTML5
+                        </span>
+                        <span
+                            class="skill-tag bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm flex items-center gap-1">
+                            <i class="fab fa-css3-alt"></i> CSS3
+                        </span>
+                        <span
+                            class="skill-tag bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm flex items-center gap-1">
+                            <i class="fab fa-js-square"></i> JavaScript
+                        </span>
+                        <span
+                            class="skill-tag bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm flex items-center gap-1">
+                            <i class="fab fa-node-js"></i> Node.js
+                        </span>
+                        <span
+                            class="skill-tag bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm flex items-center gap-1">
+                            <i class="fab fa-git-alt"></i> Git
+                        </span>
+                        <span
+                            class="skill-tag bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm flex items-center gap-1">
+                            <i class="fas fa-database"></i> MySQL
+                        </span>
+                        <span
+                            class="skill-tag bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm flex items-center gap-1">
+                            <i class="fab fa-java"></i> JAVA
+                        </span>
+                        <span
+                            class="skill-tag bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm flex items-center gap-1">
+                            <i class="fab fa-python"></i> Python
+                        </span>
+                        <span
+                            class="skill-tag bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm flex items-center gap-1">
+                            <i class="fab fa-react"></i> React Native
+                        </span>
+                        <span
+                            class="skill-tag bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm flex items-center gap-1">
+                            🐍 Django
+                        </span>
+                       
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Skills Section -->
+            <div class="mb-10">
+                <h2
+                    class="text-2xl font-bold text-primary-800 mb-6 border-b-2 border-primary-200 pb-2 flex items-center animate-slide-up">
+                    <i class="fas fa-cogs mr-3"></i> Competências Técnicas
+                </h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="bg-secondary-100 p-6 rounded-lg shadow-sm hover-scale">
+                        <h3 class="text-lg font-semibold text-primary-700 mb-4 flex items-center">
+                            <i class="fas fa-laptop-code mr-2"></i> Habilidades em TI
+                        </h3>
+                        <ul class="space-y-3">
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                                <span>Proficiência em sistemas operacionais Windows</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                                <span>Conhecimento avançado em hardware de computadores</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                                <span>Experiência em instalação e configuração de redes</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                                <span>Habilidade em diagnóstico e resolução de problemas de software</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                                <span>Conhecimento em programação web (HTML, CSS, JavaScript)</span>
+                            </li>
+                        </ul>
+
+                        <!-- <h4 class="text-md font-semibold text-primary-700 mt-6 mb-3 flex items-center">
+                            <i class="fas fa-code mr-2"></i> Tecnologias
+                        </h4> -->
+                        <!-- <div class="flex flex-wrap gap-2">
+                            <span
+                                class="skill-tag bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm">HTML5</span>
+                            <span class="skill-tag bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm">CSS3</span>
+                            <span
+                                class="skill-tag bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm">JavaScript</span>
+                            <span
+                                class="skill-tag bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm">Node.js</span>
+                            <span class="skill-tag bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm">Git</span>
+                            <span
+                                class="skill-tag bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm">MySQL</span>
+                            <span
+                                class="skill-tag bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm">JAVA</span>
+                            <span
+                                class="skill-tag bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm">Python</span>
+                            <span
+                                class="skill-tag bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm">React Native</span>
+                        </div> -->
+                    </div>
+
+
+
+                    <div class="bg-secondary-100 p-6 rounded-lg shadow-sm hover-scale">
+                        <h3 class="text-lg font-semibold text-primary-700 mb-4 flex items-center">
+                            <i class="fas fa-users mr-2"></i> Habilidades Comportamentais
+                        </h3>
+                        <ul class="space-y-3">
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                                <span>Excelentes habilidades de comunicação e atendimento ao cliente</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                                <span>Trabalho em equipe e colaboração eficaz</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                                <span>Capacidade de negociação e persuasão</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                                <span>Foco, organização e proatividade</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                                <span>Resiliência e capacidade de adaptação</span>
+                            </li>
+                        </ul>
+
+                        <h4 class="text-md font-semibold text-primary-700 mt-6 mb-3 flex items-center">
+                            <i class="fas fa-language mr-2"></i> Idiomas
+                        </h4>
+                        <div class="space-y-3">
+                            <div>
+                                <div class="flex justify-between mb-1">
+                                    <span class="text-sm font-medium text-gray-700">Português</span>
+                                    <span class="text-sm font-medium text-gray-700">Nativo</span>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" data-width="100%"></div>
+                                </div>
+                            </div>
+                            <div>
+                                <!-- <div class="flex justify-between mb-1">
+                                    <span class="text-sm font-medium text-gray-700">Inglês</span>
+                                    <span class="text-sm font-medium text-gray-700">Intermediário</span>
+                                </div> -->
+                                <div class="progress-bar">
+                                    <div class="progress-fill" data-width="60%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+
+            <!-- Experience Section -->
+            <div class="mb-10">
+                <h2
+                    class="text-2xl font-bold text-primary-800 mb-6 border-b-2 border-primary-200 pb-2 flex items-center animate-slide-up">
+                    <i class="fas fa-briefcase mr-3"></i> Experiência Profissional
+                </h2>
+                <div class="bg-secondary-100 p-6 rounded-lg shadow-sm hover-scale">
+                    <div class="flex flex-col md:flex-row md:justify-between md:items-center mb-4">
+                        <h3 class="text-xl font-semibold text-primary-700">Portal Arena – Gráfica e Cópias</h3>
+                        <span class="text-sm bg-gray-200 text-gray-800 px-3 py-1 rounded-full">
+                            <i class="far fa-clock mr-1"></i> 17 anos
+                        </span>
+                    </div>
+                    <h4 class="text-lg font-medium text-gray-700 mb-2">Empreendedor (Micro Empreendedor Individual -
+                        MEI)</h4>
+                    <p class="text-gray-600 mb-4">
+                        <i class="far fa-calendar-alt mr-1"></i> Maio de 2003 - Março de 2020 | Teresina-PI
+                    </p>
+                    <div class="mb-4">
+                        <h5 class="font-medium text-gray-800 mb-2 flex items-center">
+                            <i class="fas fa-tasks mr-2"></i> Principais Responsabilidades:
+                        </h5>
+                        <ul class="list-disc pl-5 space-y-1 text-gray-700">
+                            <li>Atendimento ao público no caixa e recebimento de pagamentos</li>
+                            <li>Gestão do negócio e operações diárias</li>
+                            <li>Manutenção de equipamentos de informática</li>
+                            <li>Suporte técnico a clientes</li>
+                            <li>Controle de estoque e finanças</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h5 class="font-medium text-gray-800 mb-2 flex items-center">
+                            <i class="fas fa-star mr-2"></i> Habilidades Desenvolvidas:
+                        </h5>
+                        <div class="flex flex-wrap gap-2">
+                            <span
+                                class="skill-tag bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm">Comunicação</span>
+                            <span
+                                class="skill-tag bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm">Negociação</span>
+                            <span
+                                class="skill-tag bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm">Organização</span>
+                            <span
+                                class="skill-tag bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm">Proatividade</span>
+                            <span
+                                class="skill-tag bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm">Relacionamento
+                                Interpessoal</span>
+                            <span class="skill-tag bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm">Gestão de
+                                Negócios</span>
+                            <span class="skill-tag bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm">Resolução
+                                de Problemas</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Certifications Section -->
+            <div class="mb-10">
+                <h2
+                    class="text-2xl font-bold text-primary-800 mb-6 border-b-2 border-primary-200 pb-2 flex items-center animate-slide-up">
+                    <i class="fas fa-certificate mr-3"></i> Certificações
+                </h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="bg-secondary-100 p-6 rounded-lg shadow-sm hover-scale">
+                        <div class="flex items-start">
+                            <div class="bg-primary-100 p-3 rounded-full mr-4">
+                                <i class="fas fa-laptop-code text-primary-700 text-xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-lg font-semibold text-primary-700">Programação Full Stack</h3>
+                                <p class="text-gray-600">SENAI-SP | 2023-2024</p>
+                                <p class="text-gray-700 mt-2">Desenvolvimento web completo, abrangendo frontend e
+                                    backend.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-secondary-100 p-6 rounded-lg shadow-sm hover-scale">
+                        <div class="flex items-start">
+                            <div class="bg-primary-100 p-3 rounded-full mr-4">
+                                <i class="fas fa-network-wired text-primary-700 text-xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-lg font-semibold text-primary-700">Redes de Computadores</h3>
+                                <p class="text-gray-600">Cisco Networking Academy | 2022</p>
+                                <p class="text-gray-700 mt-2">Fundamentos de redes e configuração de equipamentos.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-secondary-100 p-6 rounded-lg shadow-sm hover-scale">
+                        <div class="flex items-start">
+                            <div class="bg-primary-100 p-3 rounded-full mr-4">
+                                <i class="fas fa-wifi mr-2 text-primary-700 text-xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-lg font-semibold text-primary-700">AX - Academia Oxente Net</h3>
+                                <p class="text-gray-600">Certificado de Participação | 2023</p>
+                                <p class="text-gray-700 mt-2">Conclui o treinamento de Noções básicas sobre o funcionamento de redes de telecomunicação: FTTH, UTP e Rádio Enlace. Com carga horária de 12:00 horas, realizado em Outubro de 2023.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-secondary-100 p-6 rounded-lg shadow-sm hover-scale">
+                        <div class="flex items-start">
+                            <div class="bg-primary-100 p-3 rounded-full mr-4">
+                                <i class="fas fa-globe mr-2 text-primary-700 text-xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-lg font-semibold text-primary-700">Programe Day</h3>
+                                <p class="text-gray-600">Certificado de Participação | 2025</p>
+                                <p class="text-gray-700 mt-2">Participei do Programe Day, maior evento de programação e tecnologia do Piauí e região, realizado nos dias 15 e 16 de março de 2025, em Teresina - PI, com carga horária total de 10 (dez) horas.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-secondary-100 p-6 rounded-lg shadow-sm hover-scale">
+                        <div class="flex items-start">
+                            <div class="bg-primary-100 p-3 rounded-full mr-4">
+                                <i class="fas fa-university mr-2 text-primary-700 text-xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-lg font-semibold text-primary-700">MUV - Ciência em Movimento</h3>
+                                <p class="text-gray-600">Certificado de Participação | 2024</p>
+                                <p class="text-gray-700 mt-2">Participei como OUVINTE da Oficina "Introdução à análise de dados com Python", durante o MUV: Ciência em Movimento, com carga horária total de 4 horas, no dia 27 de outubro de 2023, promovido pelo IFPI - Campus São Raimundo Nonato.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-secondary-100 p-6 rounded-lg shadow-sm hover-scale">
+                        <div class="flex items-start">
+                            <div class="bg-primary-100 p-3 rounded-full mr-4">
+                                <i class="fas fa-leaf mr-2 text-green-700 text-xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-lg font-semibold text-primary-700">CITER - Conferência Internacional de Tecnologias das Energias Renováveis</h3>
+                                <p class="text-gray-600">Certificado de Participação | 2024</p>
+                                <p class="text-gray-700 mt-2">Inscrito na modalidade Presencial, participei da Conferência Internacional de Tecnologias das Energias Renováveis - CITER, no período de 03 a 05 de junho de 2024, em Teresina (PI).</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-secondary-100 p-6 rounded-lg shadow-sm hover-scale">
+                        <div class="flex items-start">
+                            <div class="bg-primary-100 p-3 rounded-full mr-4">
+                                <i class="fas fa-pen-nib mr-2 text-purple-700 text-xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-lg font-semibold text-primary-700">MUV - Ciência em Movimento</h3>
+                                <p class="text-gray-600">Certificado de Participação | 2024</p>
+                                <p class="text-gray-700 mt-2">participei das OFICINAS INTERNAS DO IFPI-CASRN, como
+                                    OUVINTE da atividade: Oficina 2 | A Gramática nos textos acadêmicos (Oficina de 4:00h), durante as ações PRÉ-MUV: Ciência em Movimento realizadas no dia 15 de outubro de 2024, promovido pelo IFPI-Campus São Raimundo Nonato.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-secondary-100 p-6 rounded-lg shadow-sm hover-scale">
+                        <div class="flex items-start">
+                            <div class="bg-primary-100 p-3 rounded-full mr-4">
+                                <i class="fas fa-laptop-code mr-2 text-gray-800 text-xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-lg font-semibold text-primary-700">MUV - Ciência em Movimento</h3>
+                                <p class="text-gray-600">Certificado de Participação | 2024</p>
+                                <p class="text-gray-700 mt-2">participei como OUVINTE da Oficina 7 | Da Codificação à
+                                    Criação: Empreendendo através da Tecnologia no Mundo Moderno, durante o MUV: Ciência em Movimento realizado no período de 16 a 18 de outubro de 2024, promovido pelo IFPI-Campus São Raimundo Nonato.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <div class="bg-gray-100 p-4 text-center text-gray-600 text-sm print:bg-white">
+            <p class="flex items-center justify-center">
+                <i class="fas fa-copyright"> </i> Todos os direitos reservados | Celso Nunes
+            </p>
+        </div>
+    </div>
+
+    <!-- Print Button -->
+    <button onclick="window.print()"
+        class="print-button fixed bottom-8 right-8 bg-primary-600 hover:bg-primary-700 text-white p-4 rounded-full shadow-lg transition-all floating-button animate-pulse-slow">
+        <i class="fas fa-print text-xl"></i>
+    </button>
+
+    <script>
+        // Animate elements on page load
+        document.addEventListener('DOMContentLoaded', function () {
+            // Progress bars animation
+            const progressBars = document.querySelectorAll('.progress-fill');
+            progressBars.forEach(bar => {
+                const width = bar.getAttribute('data-width');
+                bar.style.width = width;
+            });
+
+            // Add hover effect to all hover-scale elements
+            const hoverElements = document.querySelectorAll('.hover-scale');
+            hoverElements.forEach(el => {
+                el.addEventListener('mouseenter', () => {
+                    el.classList.add('shadow-md');
+                });
+                el.addEventListener('mouseleave', () => {
+                    el.classList.remove('shadow-md');
+                });
+            });
+
+            // Smooth scroll for anchor links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    document.querySelector(this.getAttribute('href')).scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                });
+            });
+        });
+    </script>
+</body>
+
+</html>
